@@ -1,0 +1,7 @@
+# Full account-wide Takeout export — never commit
+MyActivity.json
+Takeout/
+
+# Python environment and cache
+.venv/
+__pycache__/
