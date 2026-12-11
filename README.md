@@ -2,6 +2,13 @@
 
 A framework developed through an AI-assisted ideation process.
 
+## The Paper
+
+[*Allegorical Life and Allegorical Theology: A Two-Pillar Conceptual Framework for Analyzing Autonomous Artificial Intelligence Agents*](paper/) (manuscript version 1.2, December 2026; preprint, not peer reviewed), in two formats:
+
+- [`paper/allegorical-life-and-allegorical-theology-conceptual-framework.pdf`](paper/allegorical-life-and-allegorical-theology-conceptual-framework.pdf): the canonical version
+- [`paper/allegorical-life-and-allegorical-theology-conceptual-framework.md`](paper/allegorical-life-and-allegorical-theology-conceptual-framework.md): Markdown rendering for reading on GitHub and for reuse; if the two differ, the PDF governs
+
 ## Provenance
 
 The ideation transcript is archived in [`research/allegorical-life/provenance/`](research/allegorical-life/provenance/):
@@ -30,5 +37,6 @@ To include another chat, add a snippet of its opening prompt to `CHAT_OPENING_PR
 
 ## Repository Layout
 
+- `paper/`: the manuscript (PDF and Markdown)
 - `research/allegorical-life/provenance/`: transcript and raw Takeout excerpt
 - `scripts/convert_takeout.py`: script that produces both from `MyActivity.json`
