@@ -1,5 +1,7 @@
 # Allegorical Life
 
+10.5281/zenodo.25179112
+
 A framework developed through an AI-assisted ideation process.
 
 ## The Paper
