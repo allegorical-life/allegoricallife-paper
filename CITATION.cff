@@ -1,1 +1,27 @@
-
+cff-version: 1.2.0
+message: "If you use or reference this conceptual framework, please cite it as below."
+title: "Allegorical Life and Allegorical Theology: A Two-Pillar Conceptual Framework for Analyzing Autonomous Artificial Intelligence Agents"
+type: dataset
+authors:
+  - family-names: "Latimer"
+    given-names: "Shenole"
+    orcid: "https://orcid.org/0009-0006-6511-7295"
+    affiliation: "Independent contributor"
+version: "1.2"
+date-released: 2026-12-14
+url: "https://allegoricallife.org"
+repository-code: "https://github.com/shenole/allegorical-life"
+license: CC-BY-4.0
+keywords:
+  - "autonomous agents"
+  - "AI alignment"
+  - "artificial life"
+  - "astrobiology"
+  - "analogical modeling"
+  - "specification gaming"
+  - "self-replication"
+  - "AI governance"
+  - "philosophy of science"
+  - "theology and technology"
+  - "domestication"
+  - "feralization"
