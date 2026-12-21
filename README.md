@@ -6,7 +6,7 @@ A framework developed through an AI-assisted ideation process.
 
 ## The Paper
 
-[*Allegorical Life and Allegorical Theology: A Two-Pillar Conceptual Framework for Analyzing Autonomous Artificial Intelligence Agents*](paper/) (manuscript version 1.2, December 2026; preprint, not peer reviewed), in two formats:
+[*Allegorical Life and Allegorical Theology: A Two-Pillar Conceptual Framework for Analyzing Autonomous Artificial Intelligence Agents*](paper/) (manuscript version 1.3.1, December 2026; preprint, not peer reviewed), in two formats:
 
 - [`paper/allegorical-life-and-allegorical-theology-conceptual-framework.pdf`](paper/allegorical-life-and-allegorical-theology-conceptual-framework.pdf): the canonical version
 - [`paper/allegorical-life-and-allegorical-theology-conceptual-framework.md`](paper/allegorical-life-and-allegorical-theology-conceptual-framework.md): Markdown rendering for reading on GitHub and for reuse; if the two differ, the PDF governs
