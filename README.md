@@ -1,6 +1,6 @@
 # Allegorical Life
 
-DOI: 10.5281/zenodo.25179112
+DOI: 10.5281/zenodo.25178637
 
 A framework developed through an AI-assisted ideation process.
 
